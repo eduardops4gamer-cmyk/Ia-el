@@ -1,0 +1,23 @@
+EL IA — versão hospedável (sem Python/Pydroid no celular)
+
+O que já está preparado:
+- Aplicação Flask pronta para hospedagem web.
+- Gunicorn como servidor de produção.
+- Configuração Render em render.yaml.
+- Chave de API recebida como variável secreta ELIA_API_KEY (não coloque a chave no código nem envie pelo chat).
+
+PUBLICAÇÃO (uma vez):
+1. Crie uma conta no GitHub e um repositório novo chamado el-ia.
+2. Envie TODOS os arquivos desta pasta para esse repositório.
+3. No Render, escolha New + > Blueprint e conecte o repositório el-ia.
+4. Quando pedir ELIA_API_KEY, adicione sua chave da API do provedor. Não compartilhe essa chave com ninguém.
+5. Confirme a criação. O Render fornecerá um endereço https://....onrender.com.
+6. Abra esse endereço no Chrome do celular > menu ⋮ > Adicionar à tela inicial / Instalar app.
+
+Depois disso, o uso diário é só tocar no ícone. Não precisa abrir Pydroid nem manter o celular servindo a aplicação.
+
+IMPORTANTE:
+- A hospedagem e a API podem ter limites ou custos. O plano gratuito pode suspender o serviço após inatividade e demorar para acordar.
+- A chave da API é criada no painel do provedor; ChatGPT Plus/Free não inclui automaticamente crédito de API.
+- Nunca publique a chave em arquivos do GitHub. Configure-a somente no painel de variáveis secretas do Render.
+- Este pacote é o código pronto para publicar, não um site já hospedado. A publicação exige conectar sua própria conta e autorizar o serviço.

@@ -1,0 +1,15 @@
+services:
+  - type: web
+    name: el-ia
+    runtime: python
+    plan: free
+    buildCommand: pip install -r requirements.txt
+    startCommand: gunicorn app:app --bind 0.0.0.0:$PORT --workers 1 --threads 4 --timeout 120
+    healthCheckPath: /api/status
+    envVars:
+      - key: ELIA_API_KEY
+        sync: false
+      - key: ELIA_MODEL
+        value: gpt-4o-mini
+      - key: ELIA_API_BASE_URL
+        value: https://api.openai.com/v1
